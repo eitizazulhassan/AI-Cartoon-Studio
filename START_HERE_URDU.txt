@@ -1,0 +1,11 @@
+AI Cartoon Studio AUTO — V2.2 (Connection checked against API docs)
+1. ZIP کھول کر اس کے اندر والی فائلیں GitHub public repository root میں upload کریں۔ ZIP بذات خود upload نہ کریں۔
+2. Settings > Pages > Deploy from branch > main / (root) > Save.
+3. HTTPS GitHub Pages URL کھولیں۔ Direct file:// سے Connect کام نہیں کرے گا۔
+4. Connect AI دبائیں، Pollinations میں sign in کریں، اور TEXT+IMAGE+AUDIO اجازت کم بجٹ (مثلاً $2) کے ساتھ approve کریں۔
+5. واپس app پر Check All: Text + Picture + Voice دبائیں۔ اس کا واقعی 3 API requests کا test ہو گا جس پر credits خرچ ہو سکتے ہیں۔
+6. 3/3 pass ہوں تو 1-minute Short generate کریں، پھر long 5/10-min stories آزمائیں۔
+7. Original background music, per-scene Urdu voice, PDF/TXT, picture preview, WebM export, Backup/Restore موجود ہیں۔
+8. یہ تصویروں سے storytelling video ہے، حقیقی حرکت کرنے والی 3D animation نہیں۔
+9. Optional pk_ App Key صرف advanced setting میں؛ official docs کے مطابق بغیر pk_ بھی OAuth کی اجازت موجود ہے۔ sk_ کو کبھی GitHub repository میں نہ ڈالیں۔
+10. API authorization میں user's action لازمی ہے۔ No account token or live end-to-end test is included in this ZIP. Data/service availability may change.
